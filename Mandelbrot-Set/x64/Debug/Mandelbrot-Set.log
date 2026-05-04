@@ -1,0 +1,8 @@
+﻿  ComplexPlane.cpp
+C:\Users\jalen\CISP400\Mandelbrot-Set\ComplexPlane.cpp(55,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\jalen\CISP400\Mandelbrot-Set\ComplexPlane.cpp(56,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\jalen\CISP400\Mandelbrot-Set\ComplexPlane.cpp(67,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\jalen\CISP400\Mandelbrot-Set\ComplexPlane.cpp(68,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  main.cpp
+  Generating Code...
+  Mandelbrot-Set.vcxproj -> C:\Users\jalen\CISP400\Mandelbrot-Set\x64\Debug\Mandelbrot-Set.exe
